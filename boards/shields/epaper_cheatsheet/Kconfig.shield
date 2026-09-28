@@ -1,0 +1,4 @@
+# Combo cheat sheet for the Halcyon ePaper display.
+
+config SHIELD_EPAPER_CHEATSHEET
+    def_bool $(shields_list_contains,epaper_cheatsheet)

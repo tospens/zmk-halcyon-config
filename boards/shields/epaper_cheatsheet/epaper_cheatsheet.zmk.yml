@@ -1,0 +1,7 @@
+file_format: "1"
+id: epaper_cheatsheet
+name: ePaper combo cheat sheet
+type: shield
+requires: [mod_display_epaper]
+features:
+  - display
