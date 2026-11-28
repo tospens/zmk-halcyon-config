@@ -1,0 +1,18 @@
+# Combo cheat sheet for the Halcyon ePaper display.
+#
+# List this shield after mod_display_epaper_<art> on the half with the display.
+# That shield still sets up the display hardware; epaper_cheatsheet.conf turns
+# off its status widget and this one draws the screen instead (same battery and
+# connection strip, with the cheat sheet in place of the art). Peripheral-only:
+# widgets/ is a copy of the module's peripheral widget.
+
+if SHIELD_EPAPER_CHEATSHEET
+
+config EPAPER_CHEATSHEET
+    bool "Combo cheat sheet on the Halcyon ePaper display"
+    default y
+    select LV_FONT_MONTSERRAT_16
+    select LV_USE_IMAGE
+    select LV_USE_CANVAS
+
+endif # SHIELD_EPAPER_CHEATSHEET

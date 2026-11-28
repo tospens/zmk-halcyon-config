@@ -1,0 +1,4 @@
+/*
+ * No hardware here: mod_display_epaper_<art> provides the display node.
+ * This file only has to exist for Zephyr to recognise the shield.
+ */
